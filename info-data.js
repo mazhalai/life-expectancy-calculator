@@ -9,8 +9,8 @@ const infoData = {
         ]
     },
     sex: {
-        title: 'Sex',
-        description: 'Biological sex significantly influences life expectancy. Women typically live 4-8 years longer than men on average. This reflects differences in disease susceptibility, health behaviors, cardiovascular risk, and biological factors.',
+        title: 'Sex assigned at birth',
+        description: 'Biological sex significantly influences life expectancy. Women typically live 4-8 years longer than men on average. This reflects differences in disease susceptibility, health behaviors, cardiovascular risk, and biological factors. Baseline figures come from population statistics by sex at birth, so results are less certain for people on long-term hormone therapy.',
         research: [
             { title: 'Life expectancy differences between men and women', url: 'https://scholar.google.com/scholar?q=sex+differences+life+expectancy', authors: 'Epidemiological Research' },
             { title: 'WHO Global Health Observatory - Life expectancy by sex', url: 'https://www.who.int/', authors: 'World Health Organization' }
